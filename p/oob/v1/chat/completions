@@ -1,0 +1,6 @@
+data: {"id":"csigsec16631","object":"chat.completion.chunk","created":1798718000,"model":"csigsec16631","choices":[{"index":0,"delta":{"role":"assistant","content":"ok"},"finish_reason":null}]}
+
+data: {"id":"csigsec16631","object":"chat.completion.chunk","created":1798718000,"model":"csigsec16631","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: [DONE]
+
